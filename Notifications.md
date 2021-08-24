@@ -88,6 +88,6 @@ Send a notification (every 60 seconds) to a Gotify endpoint when a file is creat
                 </data>
             </notification>
         </notifications>
-    </watch
+    </watch>
 </watches>
 ```
