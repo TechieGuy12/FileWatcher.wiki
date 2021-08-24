@@ -6,5 +6,7 @@
 * [[Watch]]
     * [[Exclusions]]
     * [[Notifications]]
+    * [[Actions]]
+    * [[Commands]]
 * [[Logging]]
 * [[Triggers]]
