@@ -8,8 +8,8 @@ The `<watch>` element contains child elements that specifies the path of the wat
 | timeout | The number of seconds to wait for the path to exist before establishing the watch. This timeout can be used with paths that are on external hard drives that may not be connected for a time when FileWatcher is started. |
 | exclusions | The files, folders, or paths to exclude when a change is detected.<br/>For more information, see [[Exclusions]]. |
 | notifications | Send a specified notification to an API endpoint when a change is detected.<br/>For more information, see [[Notifications]]. |
-| actions | Perform an action when a change is detected. |
-| commands | Run a command when a change is detected. |
+| actions | Perform an action when a change is detected.<br/>For more information, see [[Actions]]. |
+| commands | Run a command when a change is detected.<br/>For more information, see [[Commands]]. |
 
 At least one `<notifications>`, `<actions>`, or `<commands>` element must be specified or the watch won't perform any function when a change is detected.
 
