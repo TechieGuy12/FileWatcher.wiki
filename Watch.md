@@ -22,6 +22,17 @@ Watch the path `C:\Temp` for changes:
     </watch>
 </watches>
 ```
+Watch the paths `C:\Temp` and `I:\Temp`:
+```xml
+<watches>
+    <watch>
+        <path>C:\Temp</path>
+    </watch>
+    <watch>
+        <path>I:\Temp</path>
+    </watch>
+</watches>
+```
 Watch the path `I:\Temp` for changes, but wait up to 5 minutes for the path to exist:
 ```xml
 <watches>
