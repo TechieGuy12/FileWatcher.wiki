@@ -1,5 +1,5 @@
 Installing FileWatcher is as simple as extracting the release zip file to the system. No other installation steps are needed as the application was designed to be portable.
-### Install as a Windows service
+## Install as a Windows service
 FileWatcher can be installed as a Windows service to allow for monitoring of files and folders when a user is not logged into the machine.
 
 The easiest way to install FileWatcher as a service is to use [NSSM](https://nssm.cc/). Once NSSM is downloaded, you can run the following steps to install FileWatcher as a service:
