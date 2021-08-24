@@ -1,0 +1,1 @@
+Exclusions provide a way to ignore changes to specific files, or folders in a path being watched.
