@@ -1,4 +1,4 @@
-# FileWatcher
+# About
 FileWatcher is a small application designed to monitor folders and files on the local system. When specific changes are detected a notification can be sent to and endpoint via an API request, or an action (copy, move, delete) can be performed.
 ## Installation
 Installing FileWatcher is as simple as extracting the release zip file to the system. No other installation steps are needed as the application was designed to be portable.
