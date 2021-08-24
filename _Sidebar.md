@@ -4,3 +4,4 @@
 
 [[Configuration File]]
 * [[Watch]]
+* [[Triggers]]
