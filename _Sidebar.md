@@ -1,4 +1,5 @@
 [[Home]]
 * [[Installation]]
 * [[Arguments]]
-[[Configuration Files]]
+
+[[Configuration File]]
