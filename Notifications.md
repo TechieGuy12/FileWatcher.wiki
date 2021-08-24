@@ -2,7 +2,7 @@ Notifications allows FileWatcher to send out an API request to an endpoint once 
 
 Two child elements can be specified under the `<notifications>` element: `<waittime>` and `<notification>`.
 
-The `<waittime>` element specifies the number millseconds that is used between sending requests. This applies to all notifications listed under the same `<notifications>` element. The default, and lowest amount of time, is 30000 milliseconds (30 seconds). If you specify anything lower than 30000 milliseconds, then the default of 300000 will be used. This value is used to ensure an endpoint isn't overloaded with requests if many changes are detected.
+The `<waittime>` element specifies the number of millseconds between sending requests. This applies to all notifications listed under the same `<notifications>` element. The default, and lowest amount of time, is 30000 milliseconds (30 seconds). If you specify anything lower than 30000 milliseconds, then the default of 300000 will be used. This value is used to ensure an endpoint isn't overloaded with requests if many changes are detected. All changes that will be sent to the same notification endpoint, will be queued and sent as one request to that endpoint.
 
 The `<notification>` element specifies the details of the request, which are outlined in the following sections.
 
