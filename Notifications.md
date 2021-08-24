@@ -3,7 +3,7 @@ Notifications allows FileWatcher to send out an API request to an endpoint once 
 ## Elements
 To send a notification request to an endpoint, the following information can be specified:
 
-| Element| Description |
+| Element | Description |
 | --------- | ----------- |
 | url | The URL to connect to for the notification. |
 | method | The HTTP method to use for the request. Default: POST |
@@ -15,7 +15,7 @@ This is the valid URL to the endpoint and is specified using the `<url>` element
 
 ### Method
 The `<method>` element specifies the HTTP method used in the request to the endpoint. The valid values are:
-| Method|
+| Method |
 | --------- |
 | POST |
 | GET |
@@ -43,7 +43,7 @@ The `<headers>` element allows you to specify various headers to include in the 
 The `<body>` element provides information to send in the request. You can specify any message in the `<body>` element, or you can use the `[message]` placeholder to have FileWatcher write the change message into the body.
 ### Type
 The `<type>` element indicates the type of request is to be sent to the endpoint. The valid values are:
-| Method|
+| Type |
 | --------- |
 | JSON |
 | XML|
