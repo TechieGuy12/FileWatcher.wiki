@@ -5,7 +5,7 @@ The `<watch>` element contains child elements that specifies the path of the wat
 | Element| Description |
 | --------- | ----------- |
 | path | Path of the folder to watch. File and folder exclusions are relative to the value specified in this element. |
-| timeout | The amount of seconds to wait for the path to exist before establishing the watch. This timeout can be used with paths that are on external hard drives that may not be connected for a time when FileWatcher is started. |
+| timeout | The number of seconds to wait for the path to exist before establishing the watch. This timeout can be used with paths that are on external hard drives that may not be connected for a time when FileWatcher is started. |
 | exclusions | The files, folders, or paths to exclude when a change is detected. |
 | notifications | Send a specified notification to an API endpoint when a change is detected. |
 | actions | Perform an action when a change is detected. |
@@ -14,6 +14,23 @@ The `<watch>` element contains child elements that specifies the path of the wat
 At least one `<notifications>`, `<actions>`, or `<commands>` element must be specified or the watch won't perform any function when a change is detected.
 
 ## Examples
+Watch the path `C:\Temp` for changes:
+```xml
+<watches>
+    <watch>
+        <path>C:\Temp</path>
+    </watch>
+</watches>
+```
+Watch the path `I:\Temp` for changes, but wait up to 5 minutes for the path to exist:
+```xml
+<watches>
+    <watch>
+        <path>I:\Temp</path>
+        <timeout>300</timeout>
+    </watch>
+</watches>
+```
 Watch the path `C:\Temp` for changes, and move any created file to the folder C:\Temp2:
 ```xml
 <watches>
@@ -33,4 +50,5 @@ Watch the path `C:\Temp` for changes, and move any created file to the folder C:
     </watch>
 </watches>
 ```
+
 
