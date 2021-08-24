@@ -83,7 +83,7 @@ Exclude a file or folder with the System attribute:
     <watch>
 </watches>
 ```
-Exclude a the file `C:\Temp\Documents\doc1.doc`:
+Exclude the file `C:\Temp\Documents\doc1.doc`:
 ```xml
 <watches>
     <watch>
