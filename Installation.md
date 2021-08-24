@@ -13,6 +13,6 @@ The easiest way to install FileWatcher as a service is to use [NSSM](https://nss
 | ---- | ----- |
 | Path | Path to the FileWatcher executable (fw.exe). |
 | Startup Directory | Folder containing the FileWatcher executable. |
-| Arguments | see below. |
+| Arguments | see [[Arguments]] |
 
 The above are all that is needed. You can complete the details and Log on tabs as you see fit (I highly recommend you ensure the service Startup Type is set to 'Automatic' so the service automatically starts on Windows startup.)
