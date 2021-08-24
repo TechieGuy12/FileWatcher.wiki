@@ -5,5 +5,6 @@
 [[Configuration File]]
 * [[Watch]]
     * [[Exclusions]]
+    * [[Notifications]]
 * [[Logging]]
 * [[Triggers]]
