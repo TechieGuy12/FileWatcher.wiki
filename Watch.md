@@ -6,7 +6,7 @@ The `<watch>` element contains child elements that specifies the path of the wat
 | --------- | ----------- |
 | path | Path of the folder to watch. File and folder exclusions are relative to the value specified in this element. |
 | timeout | The number of seconds to wait for the path to exist before establishing the watch. This timeout can be used with paths that are on external hard drives that may not be connected for a time when FileWatcher is started. |
-| exclusions | The files, folders, or paths to exclude when a change is detected. |
+| exclusions | The files, folders, or paths to exclude when a change is detected.<br/>For more information, please read [[Exclusions]]. |
 | notifications | Send a specified notification to an API endpoint when a change is detected. |
 | actions | Perform an action when a change is detected. |
 | commands | Run a command when a change is detected. |
