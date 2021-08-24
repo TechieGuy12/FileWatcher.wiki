@@ -1,0 +1,1 @@
+Actions allow a basic IO action to take place when a change is detected.
