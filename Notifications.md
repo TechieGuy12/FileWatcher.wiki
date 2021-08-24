@@ -1,6 +1,12 @@
-Notifications allows FileWatcher to send out an API request to an endpoint once a change has occurred.
+Notifications allows FileWatcher to send out an API request to an endpoint once a change has occurred. All notifications for a [[watch|Watch]] are specified under the `<notifications>` element within the `<watch>` element.
 
-## Elements
+Two child elements can be specified under the `<notifications>` element: `<waittime>` and `<notification>`.
+
+The `<waittime>` element specifies the number millseconds that is used between sending requests. This applies to all notifications listed under the same `<notifications>` element. The default, and lowest amount of time, is 30000 milliseconds (30 seconds). If you specify anything lower than 30000 milliseconds, then the default of 300000 will be used. This value is used to ensure an endpoint isn't overloaded with requests if many changes are detected.
+
+The `<notification>` element specifies the details of the request, which are outlined in the following sections.
+
+## Notification Elements
 To send a notification request to an endpoint, the following information can be specified:
 
 | Element | Description |
@@ -21,7 +27,7 @@ The `<method>` element specifies the HTTP method used in the request to the endp
 | GET |
 | PUT |
 | DELETE |
->**Notes:** The method names are case-sensitive, so they must be added to the configuration file exactly as shown in the table above.
+>**Note:** The method names are case-sensitive, so they must be added to the configuration file exactly as shown in the table above.
 
 The default value for the `<method>` element is `POST`.
 ### Triggers
@@ -47,6 +53,41 @@ The `<type>` element indicates the type of request is to be sent to the endpoint
 | --------- |
 | JSON |
 | XML|
->**Notes:** The typenames are case-sensitive, so they must be added to the configuration file exactly as shown in the table above.
+>**Note:** The typenames are case-sensitive, so they must be added to the configuration file exactly as shown in the table above.
 
 The default value for the `<type>` element is `JSON`.
+## Examples
+Send a notification (every 60 seconds) to a Gotify endpoint when a file is created or changed in `C:\Temp`:
+```xml
+<watches>
+    <watch>
+        <path>C:\Temp</path>
+        <notifications>
+            <waittime>60000</waittime>
+            <notification>
+                <url>http://192.0.2.100/message</url>
+                <method>POST</method>
+                <triggers>
+                    <trigger>Change</trigger>
+                    <trigger>Create</trigger>
+                </triggers>
+                <data>
+                    <headers>
+                        <header>
+                            <name>X-Gotify-Key</name>
+                            <value>AAA-A-AAAA-1-3A</value>
+                        </header>
+                    </headers>
+                    <body>
+                        {
+                            "message": "[message]",
+                            "priority": 7,
+                            "title": "File Watcher"
+                        }            
+                    </body>
+                </data>
+            </notification>
+        </notifications>
+    </watch
+</watches>
+```
