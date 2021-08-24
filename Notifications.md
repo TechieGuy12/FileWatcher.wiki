@@ -1,0 +1,1 @@
+Notifications allows FileWatcher to send out an API request to an endpoint once a change has occurred.
