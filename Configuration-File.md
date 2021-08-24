@@ -1,7 +1,6 @@
 The configuration file is an XML file that contains the settings used by FileWatcher to monitor the folders on the system. This file is needed before FileWatcher is run.
 
 A sample template is included in the release zip file that includes all the elements of the XML file that can be used. Not all elements need to be included in the configuration file, so the sub-sections below will go over each of the elements, which will provide enough information on what you should include in your configuration file.
-
 ## Layout
 The basic layout of the configuration file includes the following:  
 ```xml
