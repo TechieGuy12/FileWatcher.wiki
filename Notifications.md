@@ -10,8 +10,24 @@ The `<notification>` element specifies the details of the request, which are out
 <watches>
     <watch>
         <notifications>
-            <notification></notification>
-            <notification></notification>
+            <waittime></waittime>
+            <notification>
+                <url></url>     
+                <method></method>
+                <triggers>
+                    <trigger></trigger>
+                </triggers>
+                <data>
+                    <headers>
+                        <header>
+                            <name></name>
+                            <value></value>
+                        </header>
+                    </headers>
+                    <body></body>
+                    <type></type>            
+                </data>
+            </notification>
         </notifications>
     </watch>
 </watches>
