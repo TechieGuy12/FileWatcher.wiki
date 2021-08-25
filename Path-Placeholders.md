@@ -12,8 +12,8 @@ For the file, `C:\Temp\Documents\test.doc`, with the watch path of `C:\Temp`, th
 | Placholder| Value|
 | --------- | ----------- |
 | [exactpath] | `C:\Temp\Documents\test.doc` |
-| [fullpath] | `\Documents\test.doc` |
-| [path] | `\Documents` |
+| [fullpath] | `Documents\test.doc` |
+| [path] | `Documents` |
 | [file] | `test.doc` |
 | [filename] | `test` |
 | [extension] | `doc` |
