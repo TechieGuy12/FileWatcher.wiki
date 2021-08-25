@@ -20,9 +20,9 @@ The next few sections provide more detail on each of the exclusions.
 ### Files
 The files exclusions uses the `<files>` element and contains a list of file names specified with a `<name>` child element. Any file names that match those specified here, regardless of their path, will be excluded from performing any function when changed.
 ### Folders
-Folders can be excluded by specifying folder under the `<folders>` element. Much like the files exclusions, the `<name>` child element is used to specify the folder name. Any path that includes the folder name will be excluded, so a child folder will be excluded if a parent folder is in the folder exclusion list.
+Folders can be excluded by specifying each folder under the `<folders>` element. Much like the files exclusions, the `<name>` child element is used to specify the folder name. Any path that includes the folder name will be excluded, so a child folder will be excluded if a parent folder is in the folder exclusion list.
 ### Attributes
-To exclude a file or folder based on its attributes, the `<attributes>` element can be used. This element will contain a list of one or more `<attributes>` child elements that specify an attribute to exclude.
+To exclude a file or folder based on its attributes, the `<attributes>` element can be used. This element will contain a list of one or more `<attribute>` child elements that specify an attribute to exclude.
 The attribute values include the following:
 | Attribute| Description |
 | --------- | ----------- |
@@ -36,7 +36,7 @@ The attribute values include the following:
 ### Paths
 If a specific file or folder needs to be excluded, and the file or folder exclusion lists are too broad, you can specify a relative path to the file or folder using the `<paths>` element. You can specify multiple `<path>` child elements - one for each path - that you would to exclude.
 
-By relative, this means that the path must be specified with the path of the watch removed from the beginning. For example, if the watch path is `C:\Temp` and you would like to exclude the folder `C:\Temp\Docs\Recipe`, you would specify the path as `Docs\Recipe` in the `<path>` child element. The same would apply to a specific file.
+By relative path, this means that the path must be specified with the path of the watch removed from the beginning. For example, if the watch path is `C:\Temp` and you would like to exclude the folder `C:\Temp\Docs\Recipe`, you would specify the path as `Docs\Recipe` in the `<path>` child element. The same would apply to a specific file.
 
 ## Logging
 If a file or folder change was excluded for a specified reason, the exclusion will be logged into the log file. If you are unsure why no function was performed on a change, check the log file to determine if the change was excluded.
