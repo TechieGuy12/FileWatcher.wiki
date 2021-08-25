@@ -1,7 +1,31 @@
 Exclusions provide a way to ignore changes to specific files, or folders in a path being watched. To add exclusions to a [[watch|Watch]], you would add the `<exclusions>` child element, and then one or more exclusion-type elements within the `<exclusions>` element. Exclusions can be file names, folder names, file or folder attributes and paths relative to the watch path.
 
 Exclusions are processed before any other function for the watch is performed, so adding an exclusions will prevent notifications, actions, or commands from being run for change.
-
+## Structure
+```xml
+<watches>
+    <watch>
+        <exclusions>
+            <files>
+                <name></name>
+                <name></name>
+            </files>
+            <folders>
+                <name></name>
+                <name></name>
+            </folders>
+            <attributes>
+                <attribute></attribute>
+                <attribute></attribute>
+            </attributes>
+            <paths>
+                <path></path>
+                <path></path>
+            </paths>
+        </exclusions>
+    </watch>
+</watches>
+```
 ## Types of Exclusions
 There are different types of exclusions that can be specified within the `<exclusions>` element. These include the following:
 | Exclusion| Description |
