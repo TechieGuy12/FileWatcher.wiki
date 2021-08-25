@@ -34,7 +34,7 @@ The full path to the file to execute is specified using the `<path>` element. Th
 ### Arguments
 Arguments to pass into the execute file are specified using the `<arguments>` element. This is a string value of all the arguments, so they are not separated by separate child elements within this element. The arguments can use [[Path Placeholders]] to provide dynamic paths for arguments that need such information.
 ## Examples
-Call an the executable `C:\Tools\fv\fv.exe` with the arguments `-f [exactpath]` when a file is created in `C:\Temp`. If the file created is `C:\Temp\test.doc`, then the command that is run is `C:\Tools\fv\fv.exe -f "C:\Temp\test.doc"`
+Call an executable `C:\Tools\fv\fv.exe` with the arguments `-f [exactpath]` when a file is created in `C:\Temp`. If the file created is `C:\Temp\test.doc`, then the command that is run is `C:\Tools\fv\fv.exe -f "C:\Temp\test.doc"`
 ```xml
 <watches>
     <watch>
