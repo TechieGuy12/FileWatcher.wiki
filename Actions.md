@@ -7,8 +7,15 @@ Since a watch can perform multiple actions, the `<actions>` element can include 
 <watches>
     <watch>
         <actions>
-            <action></action>
-            <action></action>
+            <action>
+                <triggers>
+                    <trigger></trigger>
+                </triggers>            
+                <type></type>
+                <source></source>
+                <destination></destination>
+                <verify></verify>
+            </action>
         </actions>
     </watch>
 </watches>
