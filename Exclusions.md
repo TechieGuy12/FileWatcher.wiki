@@ -8,18 +8,14 @@ Exclusions are processed before any other function for the watch is performed, s
         <exclusions>
             <files>
                 <name></name>
-                <name></name>
             </files>
             <folders>
-                <name></name>
                 <name></name>
             </folders>
             <attributes>
                 <attribute></attribute>
-                <attribute></attribute>
             </attributes>
             <paths>
-                <path></path>
                 <path></path>
             </paths>
         </exclusions>
