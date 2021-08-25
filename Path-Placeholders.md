@@ -16,4 +16,4 @@ For the file, `C:\Temp\Documents\test.doc`, with the watch path of `C:\Temp`, th
 | [path] | `Documents` |
 | [file] | `test.doc` |
 | [filename] | `test` |
-| [extension] | `doc` |
+| [extension] | `.doc` |
