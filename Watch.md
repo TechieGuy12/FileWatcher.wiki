@@ -1,5 +1,17 @@
 The information about what path to watch is specified within the `<watch>` element, which is a child element of the `<watches>` root element. For each path you would like to watch, you will need to add a `<watch>` element for each path. The configuration file can include multiple child `<watch>` elements in the `<watches>` element.
-
+## Structure
+```xml
+<watches>
+    <watch>
+        <path></path>
+        <timeout></timeout>
+        <exclusions></exclusions>
+        <notifications></notifications>
+        <actions></actions>
+        <commands></commands>
+    </watch>
+</watches>
+```
 ## Child Elements
 The `<watch>` element contains child elements that specifies the path of the watch, as well as what to do when a change is detected.
 | Element| Description |
