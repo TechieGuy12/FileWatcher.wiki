@@ -3,7 +3,7 @@ Any messages or errors that happen within FileWatcher are written to a log file.
 ## Elements
 | Element| Description |
 | --------- | ----------- |
-| path | The full path to the log file. Default %TEMP%\fw.log. |
+| path | The full path to the log file. Default `%TEMP%\fw.log`. |
 | size | The maximum size of the log file in megabytes before the log file is rolled over to a new file. Default: 5. |
 | number | The number of log files to retain. Default: 10. |
 
