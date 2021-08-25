@@ -4,6 +4,18 @@ A watch can contain execute multiple commands for a change. Each command is spec
 
 >**Warning:** Be careful when running commands. The commands will run under the context of the user that is running FileWatcher. If the System or administrator user is running FileWatcher, than any commands will run under the System or administrator context.
 
+## Structure
+```xml
+<watches>
+    <watch>
+        <commands>
+            <command></command>
+            <command></command>
+        </commands>
+    </watch>
+</watches>
+```
+
 ## Command Elements
 The following elements are used to specify the command to execute:
 | Element | Description |
