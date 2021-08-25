@@ -62,7 +62,6 @@ Delete a matching file in `C:\Temp` when one is created in `C:\Temp2`. If the fi
                 </triggers>            
                 <type>Delete</type>
                 <source>C:\Temp\[fullpath]</source>
-                <destination></destination>
                 <verify>true</verify>
             </action>
         </actions>         
