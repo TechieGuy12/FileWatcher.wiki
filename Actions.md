@@ -2,6 +2,18 @@ Actions allow a basic IO operation to be performed when a file or folder change 
 
 Since a watch can perform multiple actions, the `<actions>` element can include one or more `<action>` child elements that specify the details of the action.
 
+## Structure
+```xml
+<watches>
+    <watch>
+        <actions>
+            <action></action>
+            <action></action>
+        </actions>
+    </watch>
+</watches>
+```
+
 ## Action Elements
 To perform an action, the following information can be specified:
 | Element| Description |
