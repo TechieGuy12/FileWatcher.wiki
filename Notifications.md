@@ -1,4 +1,4 @@
-Notifications allows FileWatcher to send out an API request to an endpoint once a change has occurred. All notifications for a [[watch|Watch]] are specified under the `<notifications>` element within the `<watch>` element.
+Notifications allow FileWatcher to send out an API request to an endpoint once a change has occurred. All notifications for a [[watch|Watch]] are specified under the `<notifications>` element within the `<watch>` element.
 
 Two child elements can be specified under the `<notifications>` element: `<waittime>` and `<notification>`.
 
