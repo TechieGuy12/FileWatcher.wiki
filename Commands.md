@@ -9,13 +9,17 @@ A watch can contain execute multiple commands for a change. Each command is spec
 <watches>
     <watch>
         <commands>
-            <command></command>
-            <command></command>
+            <command>
+                <triggers>
+                    <trigger></trigger>
+                </triggers>                      
+                <path></path>                 
+                <arguments></arguments>
+            </command>
         </commands>
     </watch>
 </watches>
 ```
-
 ## Command Elements
 The following elements are used to specify the command to execute:
 | Element | Description |
