@@ -10,4 +10,4 @@
     * [[Commands]]
 * [[Logging]]
 * [[Triggers]]
-* [[Placeholders]]
+* [[Path Placeholders]]
