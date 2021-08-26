@@ -1,4 +1,4 @@
-Notifications allow FileWatcher to send out an API request to an endpoint once a change has occurred. All notifications for a [[watch|Watch]] are specified under the `<notifications>` element within the `<watch>` element.
+Notifications allow File Watcher to send out an API request to an endpoint once a change has occurred. All notifications for a [[watch|Watch]] are specified under the `<notifications>` element within the `<watch>` element.
 
 Two child elements can be specified under the `<notifications>` element: `<waittime>` and `<notification>`.
 
@@ -72,7 +72,7 @@ The `<headers>` element allows you to specify various headers to include in the 
 </headers>
 ```
 ### Body
-The `<body>` element provides information to send in the request. You can specify any message in the `<body>` element, or you can use the `[message]` placeholder to have FileWatcher write the change message into the body.
+The `<body>` element provides information to send in the request. You can specify any message in the `<body>` element, or you can use the `[message]` placeholder to have File Watcher write the change message into the body.
 ### Type
 The `<type>` element indicates the type of request is to be sent to the endpoint. The valid values are:
 | Type |
