@@ -2,7 +2,7 @@ Commands allows a specified command to execute when a file or folder in a [[watc
 
 A watch can contain execute multiple commands for a change. Each command is specified within a `<command>` element within the `<commands>` element.
 
->**Warning:** Be careful when running commands. The commands will run under the context of the user that is running FileWatcher. If the System or administrator user is running FileWatcher, than any commands will run under the System or administrator context.
+>**Warning:** Be careful when running commands. The commands will run under the context of the user that is running File Watcher. If the System or administrator user is running File Watcher, than any commands will run under the System or administrator context.
 
 ## Structure
 ```xml
