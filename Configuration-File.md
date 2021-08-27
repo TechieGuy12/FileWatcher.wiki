@@ -15,4 +15,4 @@ The basic layout of the configuration file includes the following:
 ```
 The above shows the necessary elements in the configuration file, which contains the root element `<watches>`, followed by any number of `<watch>` elements - one for each path you would like to watch.
 
-Only one of the `<notifications>`, `<actions>`, or `<commands>` elements is needed, but at least one must be included. If none of those elements exist, then the File Watcher won't perform an function when a change is detected.
+Only one of the `<notifications>`, `<actions>`, or `<commands>` elements is needed, but at least one must be included. If none of those elements exist, then the File Watcher won't perform any function when a change is detected.
