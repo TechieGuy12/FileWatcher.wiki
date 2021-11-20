@@ -29,7 +29,7 @@ To perform an action, the following information can be specified:
 | type | The type of action to perform. |
 | source | The source file location. Can include [[Path Placeholders]]. |
 | destination | The destination file location. Can include [[Path Placeholders]].<br />Not used by the `Delete` action. |
-| verify| Flag that indicates whether files are to be verfied using a hash for the `Copy` or `Move` action. Default: false. |
+| verify| Flag that indicates whether files are to be verified using a hash for the `Copy` or `Move` action. Default: false. |
 ### Triggers
 Information about the valid triggers, can be found on the [[Triggers]] page.
 ### Type
