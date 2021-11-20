@@ -31,7 +31,7 @@ There are different types of exclusions that can be specified within the `<exclu
 | attributes | File or folder attributes to exclude. |
 | paths | Paths relative to the watch path to exclude. |
 
-Each of the above exclusion represent on child element of the `<exclusions>` element for a watch. All of the elements can contain a list of what to exclude, so for example, multiple files names can be specified under the `<files>` element, or multiple attributes can be specified under the `<attributes>` element.
+Each of the above exclusions represent a child element of the `<exclusions>` element for a watch. All of the elements can contain a list of what to exclude, so for example, multiple files names can be specified under the `<files>` element, or multiple attributes can be specified under the `<attributes>` element.
 
 Any number of exclusions can be used, so you can exclude based on both file names and attributes, or attributes and paths, or even specify exclusions for each outlined above. When specifying multiple exclusions, the change is checked against any of the exclusions, and if it matches the change is excluded. The change location doesn't have to match all specified exclusions, it only needs to match one.
 
