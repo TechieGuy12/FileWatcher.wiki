@@ -26,8 +26,8 @@ Exclusions are processed before any other function for the watch is performed, s
 There are different types of exclusions that can be specified within the `<exclusions>` element. These include the following:
 | Exclusion| Description |
 | --------- | ----------- |
-| files | Files to exclude. |
-| folders | Folders to exclude. |
+| files | File patterns for the filter.<br />For more information, see [[Patterns]]. |
+| folders | Folder patterns for the filter.<br />For more information, see [[Patterns]]. |
 | attributes | File or folder attributes to exclude. |
 | paths | Paths relative to the watch path to exclude. |
 
