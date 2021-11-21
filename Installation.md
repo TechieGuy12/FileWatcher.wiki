@@ -1,4 +1,5 @@
 Installing File Watcher is as simple as extracting the release zip file to the system. No other installation steps are needed as the application was designed to be portable.
+
 ## Install as a Windows service
 File Watcher can be installed as a Windows service to allow for monitoring of files and folders when a user is not logged into the machine.
 
