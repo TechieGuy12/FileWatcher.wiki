@@ -34,7 +34,7 @@ The `<watch>` element contains child elements that specifies the path of the wat
 At least one `<notifications>`, `<actions>`, or `<commands>` element must be specified or the watch won't perform any function when a change is detected.
 
 With respect to filters and exclusions, exclusions will take precedence. This means that if a file or folder is matched by both a filter and exclusion, the file or folder will be excluded.
- 
+
 ## Examples
 
 Watch the path `C:\Temp` for changes:

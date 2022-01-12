@@ -1,5 +1,9 @@
+#
+
 As mentioned on the [[Installation]] page, File Watcher doesn't need to be installed, but it can run as a service. Regardless of how File Watcher is run, there are several command line arguments you can provide that allows you to configure the application.
+
 ## Command Line Arguments
+
 There are a few command line arguments that can be used with fw.exe. They are described below:
 | Argument | Description |
 | --------- | ----------- |

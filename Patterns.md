@@ -1,6 +1,9 @@
+#
+
 Patterns are used to specify files and folders to include or exclude from a [[watch|Watch]] path. By using the [[filters|Filters]] element along with the patterns, you can specify which files to include in the watch. Using patterns with the [[exclusion|Exclusion]] element, you can exclude files from a watch.
 
 The patterns is not a specific element within the configuration file. You specify patterns to control how FileWatcher will work with files and folders that are changed. There are four patterns that can be specified:
+
 | Pattern| Description |
 | --------- | ----------- |
 | Exact | Specify the exact file or folder. |
@@ -9,6 +12,7 @@ The patterns is not a specific element within the configuration file. You specif
 | Regular Expression | Using a regular expression to provided more granular matching. |
 
 ## File Masks
+
 A file mask is used to on command line to search for multiple files of the same time, or similar names. In terms of pattern matching, it performs the same function.
 
 You can use different file masks to match a specific pattern. To lookup valid files masks, look for DOS file masks.
@@ -16,17 +20,20 @@ You can use different file masks to match a specific pattern. To lookup valid fi
 ### Examples
 
 All files:
-```
+
+```text
 *.*
 ```
 
 All files ending with a `.doc` extension:
-```
+
+```text
 *.doc
 ```
 
 All files that have `test` in the name:
-```
+
+```text
 test.*
 ```
 
