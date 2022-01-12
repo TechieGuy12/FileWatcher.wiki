@@ -6,6 +6,7 @@
 [[Configuration File]]
 
 * [[Watch]]
+  * [[Filters]]
   * [[Exclusions]]
   * [[Notifications]]
   * [[Actions]]
