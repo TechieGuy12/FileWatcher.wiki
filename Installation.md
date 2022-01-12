@@ -1,5 +1,3 @@
-#
-
 Installing File Watcher is as simple as extracting the release zip file to the system. No other installation steps are needed as the application was designed to be portable.
 
 ## Install as a Windows service

@@ -1,5 +1,3 @@
-#
-
 Specific functions for a [[watch|Watch]] that require specifying a path can make use of placeholders to provide dynamic file or folder locations. The valid placeholders are outlined in the table below.
 
 | Placholder| Description |

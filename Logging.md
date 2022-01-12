@@ -1,5 +1,3 @@
-#
-
 Any messages or errors that happen within File Watcher are written to a log file. If you would like to provide more specific information about the log file, you can specify it in the configuration file using the `<logging>` element within the `<watches>` element.
 
 ## Elements

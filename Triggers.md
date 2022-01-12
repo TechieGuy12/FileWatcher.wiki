@@ -1,5 +1,3 @@
-#
-
 The `<triggers>` element contains the changes that will trigger the functionality for a watch. The valid trigger values are as follows:
 
 | Trigger| Description |

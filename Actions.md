@@ -1,5 +1,3 @@
-#
-
 Actions allow a basic IO operation to be performed when a file or folder change is detected. There are three actions that can be performed: `Copy`, `Move`, and `Delete`. These three operations can be performed on any specified source or destination location. All actions for a [[watch|Watch]] are listed within the `<actions>` element within the `<watch>` element.
 
 Since a watch can perform multiple actions, the `<actions>` element can include one or more `<action>` child elements that specify the details of the action.

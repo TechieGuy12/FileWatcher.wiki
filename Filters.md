@@ -1,5 +1,3 @@
-#
-
 Filters provide a way to watch for changes to specific files, or folders in a path being watched. To add filters to a [[watch|Watch]], you would add the `<filters>` child element, and then one or more filter-type elements within the `<filters>` element. Filters can be file names, folder names, file or folder attributes and paths relative to the watch path.
 
 Filters are processed before any other function for the watch is performed, so adding a filter will limit notifications, actions, or commands to being run only if a file or folder is matched with a filter.

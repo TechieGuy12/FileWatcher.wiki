@@ -1,5 +1,3 @@
-#
-
 As mentioned on the [[Installation]] page, File Watcher doesn't need to be installed, but it can run as a service. Regardless of how File Watcher is run, there are several command line arguments you can provide that allows you to configure the application.
 
 ## Command Line Arguments

@@ -1,5 +1,3 @@
-#
-
 The information about what path to watch is specified within the `<watch>` element, which is a child element of the `<watches>` root element. For each path you would like to watch, you will need to add a `<watch>` element for each path. The configuration file can include multiple child `<watch>` elements in the `<watches>` element.
 
 ## Structure

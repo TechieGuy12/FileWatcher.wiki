@@ -1,5 +1,3 @@
-#
-
 Commands allows a specified command to execute when a file or folder in a [[watch|Watch]] path is changed. The commands are specified within the `<commands>` element that is a child of the `<watch>` element.
 
 A watch can contain execute multiple commands for a change. Each command is specified within a `<command>` element within the `<commands>` element.
