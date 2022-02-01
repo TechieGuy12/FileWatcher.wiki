@@ -21,6 +21,6 @@ The above are all that is needed. You can complete the details and Log on tabs a
 
 ## Linux and MacOS - Experimental
 
-There are compiled versions for both Linux and MacOS available for download. FileWatcher has been test on ARCHLinux and worked without any issues, but no other testing has been completed.
+There are compiled versions for both Linux and MacOS available for download. FileWatcher has been tested on ARCHLinux and worked without any issues, but no other testing has been completed.
 
 Just like the Windows version, FileWatcher for Linux and MacOS is a self-contained, portable file that is just extracted to a folder. If the application doesn't work, as intended, you can just delete the FileWatcher file.
