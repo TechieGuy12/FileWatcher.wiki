@@ -18,3 +18,9 @@ The easiest way to install File Watcher as a service is to use [NSSM](https://ns
 | Arguments | see [[Arguments]] |
 
 The above are all that is needed. You can complete the details and Log on tabs as you see fit (I highly recommend you ensure the service Startup Type is set to 'Automatic' so the service automatically starts on Windows start up.)
+
+## Linux and MacOS - Experimental
+
+There are compiled versions for both Linux and MacOS available for download. FileWatcher has been tested on ARCHLinux and worked without any issues, but no other testing has been completed.
+
+Just like the Windows version, FileWatcher for Linux and MacOS is a self-contained, portable file that is just extracted to a folder. If the application doesn't work, as intended, you can just delete the FileWatcher file.
