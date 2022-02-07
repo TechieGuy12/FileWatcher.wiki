@@ -8,9 +8,9 @@ Specific functions for a [[watch|Watch]] that require specifying a path can make
 | [file] | The name of the changed file with the extension. |
 | [filename] | The name of the changed file without the extension. |
 | [extension] | The extension of the changed file. |
-| [createddate:{format}] | The created date and time of the changed file. For format information please see [[Date-Format]] |
-| [modifieddate:{format}] | The modified date and time of the changed file. For format information please see [[Date-Format]] |
-| [currentdate:{format}] | The current system date and time. For format information please see [[Date-Format]] |
+| [createddate:format] | The created date and time of the changed file. For format information please see [[Date-Format]] |
+| [modifieddate:format] | The modified date and time of the changed file. For format information please see [[Date-Format]] |
+| [currentdate:format] | The current system date and time. For format information please see [[Date-Format]] |
 
 ## Examples
 
