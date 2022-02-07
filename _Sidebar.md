@@ -14,4 +14,4 @@
 * [[Logging]]
 * [[Triggers]]
 * [[Path Placeholders]]
-* [[Date Formats]]
+* [[Date Format]]
