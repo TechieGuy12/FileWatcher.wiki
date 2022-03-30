@@ -15,3 +15,4 @@
 * [[Triggers]]
 * [[Path Placeholders]]
 * [[Date Format]]
+* [[Use Cases]]
