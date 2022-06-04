@@ -64,7 +64,7 @@ This is a boolean value, and the valid values are `true` and `false`.
 
 The default value for the `<verify>` element is `false`.
 
-###  Keep Timestamps
+### Keep Timestamps
 
 The `<keepTimestamps>` element indicates that when a `Copy` or `Move` action is performed, the creation and modified timestamps of the source file will be kept for the destination file.
 
