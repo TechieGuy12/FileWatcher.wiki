@@ -16,6 +16,7 @@ Since a watch can perform multiple actions, the `<actions>` element can include 
                 <source></source>
                 <destination></destination>
                 <verify></verify>
+                <keepTimestamps></keepTimestamps>
             </action>
         </actions>
     </watch>
@@ -32,6 +33,7 @@ To perform an action, the following information can be specified:
 | source | The source file location. Can include [[Path Placeholders]]. |
 | destination | The destination file location. Can include [[Path Placeholders]]. Not used by the `Delete` action. |
 | verify| Flag that indicates whether files are to be verified using a hash for the `Copy` or `Move` action. Default: false. |
+| keepTimestamps | Indicates that the destination creation and modified timestamps should be kept the same as the source. Only applies to the `Copy` and `Move` actions. |
 
 ### Triggers
 
@@ -58,9 +60,17 @@ The destination path is specified with the `<destination>` element. This value i
 
 The `<verify>` element indicates that when a `Copy` or `Move` action is to be performed, the source and destination file hashes are generated and compared to ensure both files are identical.
 
-This is a Boolean value, and the valid values are `true` and `false`.
+This is a boolean value, and the valid values are `true` and `false`.
 
 The default value for the `<verify>` element is `false`.
+
+### Keep Timestamps
+
+The `<keepTimestamps>` element indicates that when a `Copy` or `Move` action is performed, the creation and modified timestamps of the source file will be kept for the destination file.
+
+This is a boolean value, and the valid values are `true` and `false`.
+
+The default value for the `<keepTimestamps>` element is `false`.
 
 ## Examples
 
