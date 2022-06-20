@@ -8,7 +8,7 @@ For my family photos and videos, I always keep the original files, and don't mak
 
 I have setup File Watcher to alert me if any photos or videos are created, modified, renamed, or deleted. This is done by sending a message to my [Gotify server](https://gotify.net/) that includes the full path to the file that was changed. I use the [[Notification|Notifications]] element to send the message to the Gotify server on any change.
 
-In addition, if a file is created I call an [File Verification](https://github.com/TechieGuy12/FileVerification) application to generate a hash of the file and store it in the same folder as the file. This is done using the [[Command|Commands]] element with the `Create` [[trigger|Triggers]].
+In addition, if a file is created I call the [File Verification](https://github.com/TechieGuy12/FileVerification) application to generate a hash of the file and store it in the same folder as the file. This is done using the [[Command|Commands]] element with the `Create` [[trigger|Triggers]].
 
 The [[watch|Watch]] XML config for the photos watch is shown below:
 
