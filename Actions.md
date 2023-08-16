@@ -17,6 +17,7 @@ Since a watch can perform multiple actions, the `<actions>` element can include 
                 <destination></destination>
                 <verify></verify>
                 <keepTimestamps></keepTimestamps>
+                <waitbefore></waitbefore>
             </action>
         </actions>
     </watch>
@@ -34,6 +35,7 @@ To perform an action, the following information can be specified:
 | destination | The destination file location. Can include [[Placeholders]]. Not used by the `Delete` action. |
 | verify| Flag that indicates whether files are to be verified using a hash for the `Copy` or `Move` action. Default: false. |
 | keepTimestamps | Indicates that the destination creation and modified timestamps should be kept the same as the source. Only applies to the `Copy` and `Move` actions. |
+| waitbefore | Number of milliseconds to wait before performing the action. |
 
 ### Triggers
 

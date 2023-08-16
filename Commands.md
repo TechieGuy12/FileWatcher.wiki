@@ -16,6 +16,7 @@ A watch can contain execute multiple commands for a change. Each command is spec
                 </triggers>                      
                 <path></path>                 
                 <arguments></arguments>
+                <waitbefore></waitbefore>
             </command>
         </commands>
     </watch>
@@ -30,6 +31,7 @@ The following elements are used to specify the command to execute:
 | triggers | The triggers for the notification. For more information, see [[Triggers]]. |
 | path | The full path of the file to execute. Can include [[Placeholders]]. |
 | arguments | Arguments to pass into the command. Can include [[Placeholders]]. |
+| waitbefore | Number of milliseconds to wait before running the command. |
 
 ### Triggers
 
