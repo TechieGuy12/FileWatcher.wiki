@@ -8,10 +8,16 @@ Specific functions for a [[watch|Watch]] that require specifying a path can make
 | --------- | ----------- |
 | [exactpath] | The full path of the changed file, including the watch path. |
 | [fullpath] | The full path of the changed file, excluding the watch path. |
-| [path] | The path of the changed file without the watch path and the file |
+| [path] | The path of the changed file without the watch path and the file. |
 | [file] | The name of the changed file with the extension. |
 | [filename] | The name of the changed file without the extension. |
 | [extension] | The extension of the changed file. |
+| [oldexactpath] | The original full path of the renamed file, including the watch path. |
+| [oldfullpath] | The original full path of the renamed file, excluding the watch path. |
+| [oldpath] | The original path of the renamed file without the watch path and the file. |
+| [oldfile] | The original name of the renamed file with the extension. |
+| [oldfilename] | The original name of the renamed file without the extension. |
+| [oldextension] | The original extension of the renamed file. |
 | [createddate:format] | The created date and time of the changed file. For format information please see [[Date Format]] |
 | [modifieddate:format] | The modified date and time of the changed file. For format information please see [[Date Format]] |
 | [currentdate:format] | The current system date and time. For format information please see [[Date Format]] |
