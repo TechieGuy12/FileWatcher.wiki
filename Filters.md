@@ -20,6 +20,7 @@ Filters are processed before any other function for the watch is performed, so a
             <paths>
                 <path></path>
             </paths>
+            <log></log>
         </filters>
     </watch>
 </watches>
@@ -34,6 +35,7 @@ There are different types of filters that can be specified within the `<filters>
 | folders | Folder patterns for the filter. For more information, see [[Patterns]]. |
 | attributes | File or folder attributes to match. |
 | paths | Paths relative to the watch path to match. |
+| log | Set to `false` to disable logging of exclusions, or `true` to keep logging. Defaults to `true`.
 
 Each of the above filters represent a child element of the `<filters>` element for a watch. All of the elements can contain a list of what to filter, so for example, multiple files names can be specified under the `<files>` element, or multiple attributes can be specified under the `<attributes>` element.
 

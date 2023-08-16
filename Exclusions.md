@@ -20,6 +20,7 @@ Exclusions are processed before any other function for the watch is performed, s
             <paths>
                 <path></path>
             </paths>
+            <log></log>
         </exclusions>
     </watch>
 </watches>
@@ -34,6 +35,7 @@ There are different types of exclusions that can be specified within the `<exclu
 | folders | Folder patterns for the filter. For more information, see [[Patterns]]. |
 | attributes | File or folder attributes to exclude. |
 | paths | Paths relative to the watch path to exclude. |
+| log | Set to `false` to disable logging of exclusions, or `true` to keep logging. Defaults to `true`.
 
 Each of the above exclusions represent a child element of the `<exclusions>` element for a watch. All of the elements can contain a list of what to exclude, so for example, multiple files names can be specified under the `<files>` element, or multiple attributes can be specified under the `<attributes>` element.
 
