@@ -28,8 +28,8 @@ The following elements are used to specify the command to execute:
 | Element | Description |
 | --------- | ----------- |
 | triggers | The triggers for the notification. For more information, see [[Triggers]]. |
-| path | The full path of the file to execute. Can include [[Path Placeholders]]. |
-| arguments | Arguments to pass into the command. Can include [[Path Placeholders]]. |
+| path | The full path of the file to execute. Can include [[Placeholders]]. |
+| arguments | Arguments to pass into the command. Can include [[Placeholders]]. |
 
 ### Triggers
 
@@ -37,11 +37,11 @@ Information about the valid triggers, can be found on the [[Triggers]] page.
 
 ### Path
 
-The full path to the file to execute is specified using the `<path>` element. The path value specified can use [[Path Placeholders]] to provide dynamic path.
+The full path to the file to execute is specified using the `<path>` element. The path value specified can use [[Placeholders]] to provide dynamic path.
 
 ### Arguments
 
-Arguments to pass into the execute file are specified using the `<arguments>` element. This is a string value of all the arguments, so they are not separated by separate child elements within this element. The arguments can use [[Path Placeholders]] to provide dynamic paths for arguments that need such information.
+Arguments to pass into the execute file are specified using the `<arguments>` element. This is a string value of all the arguments, so they are not separated by separate child elements within this element. The arguments can use [[Placeholders]] to provide dynamic paths for arguments that need such information.
 
 ## Examples
 

@@ -1,3 +1,7 @@
+Placeholders can be used to have information replaced dynamically with different values. Below is a list of placeholders that can be used.
+
+## Path Placeholders
+
 Specific functions for a [[watch|Watch]] that require specifying a path can make use of placeholders to provide dynamic file or folder locations. The valid placeholders are outlined in the table below.
 
 | Placeholder| Description |
@@ -11,6 +15,15 @@ Specific functions for a [[watch|Watch]] that require specifying a path can make
 | [createddate:format] | The created date and time of the changed file. For format information please see [[Date Format]] |
 | [modifieddate:format] | The modified date and time of the changed file. For format information please see [[Date Format]] |
 | [currentdate:format] | The current system date and time. For format information please see [[Date Format]] |
+
+## Additional Placeholders
+
+Some placeholders are not date-related but can be used in the same way as the date placeholders.
+
+| Placeholder| Description |
+| --------- | ----------- |
+| [env:{name}] | Gets the value of the environment variable specified by {name}. |
+| [urlenc:{value}] | URL-encodes the string specified by {value}. |
 
 ## Examples
 

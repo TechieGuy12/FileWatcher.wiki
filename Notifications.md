@@ -41,7 +41,7 @@ To send a notification request to an endpoint, the following information can be 
 
 | Element | Description |
 | --------- | ----------- |
-| url | The URL to connect to for the notification. |
+| url | The URL to connect to for the notification. Can include [[Placeholders]] |
 | method | The HTTP method to use for the request. Default: POST |
 | triggers | The triggers for the notification. For more information, see [[Triggers]]. |
 | data | Data to send for the request. |
@@ -73,7 +73,11 @@ The `<data>` element contains information that is sent to the endpoint. This ele
 
 #### Headers
 
-The `<headers>` element allows you to specify various headers to include in the request. Each header is specified within a `<header>` child element, and contains a `<name>` and `<value>` pair of elements. For example:
+The `<headers>` element allows you to specify various headers to include in the request. Each header is specified within a `<header>` child element, and contains a `<name>` and `<value>` pair of elements.
+
+The `<value>` element can include [[Placeholders]].
+
+For example:
 
 ```xml
 <headers>
@@ -88,6 +92,8 @@ The `<headers>` element allows you to specify various headers to include in the 
 
 The `<body>` element provides information to send in the request. You can specify any message in the `<body>` element, or you can use the `[message]` placeholder to have File Watcher write the change message into the body.
 
+The `<body>` element can include [[Placeholders]].
+
 ### Type
 
 The `<type>` element indicates the type of request is to be sent to the endpoint. The valid values are:
@@ -101,7 +107,9 @@ The default value for the `<type>` element is `JSON`.
 
 ## Examples
 
-Send a notification (every 60 seconds) to a Gotify endpoint when a file is created or changed in `C:\Temp`:
+Send a notification (every 60 seconds) to a Gotify endpoint when a file is created or changed in `C:\Temp`.
+
+Note that both the Gotify URL and key are retrieved from two environment variables.
 
 ```xml
 <watches>
@@ -110,7 +118,7 @@ Send a notification (every 60 seconds) to a Gotify endpoint when a file is creat
         <notifications>
             <waittime>60000</waittime>
             <notification>
-                <url>http://192.0.2.100/message</url>
+                <url>[env:gotify_url]/message</url>
                 <method>POST</method>
                 <triggers>
                     <trigger>Change</trigger>
@@ -120,7 +128,7 @@ Send a notification (every 60 seconds) to a Gotify endpoint when a file is creat
                     <headers>
                         <header>
                             <name>X-Gotify-Key</name>
-                            <value>AAA-A-AAAA-1-3A</value>
+                            <value>[env:gotify_key]</value>
                         </header>
                     </headers>
                     <body>

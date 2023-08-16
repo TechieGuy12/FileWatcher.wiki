@@ -13,6 +13,6 @@
   * [[Commands]]
 * [[Logging]]
 * [[Triggers]]
-* [[Path Placeholders]]
+* [[Placeholders]]
 * [[Date Format]]
 * [[Use Cases]]

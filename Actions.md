@@ -30,8 +30,8 @@ To perform an action, the following information can be specified:
 | --------- | ----------- |
 | triggers | The triggers for the notification. For more information, see [[Triggers]]. |
 | type | The type of action to perform. |
-| source | The source file location. Can include [[Path Placeholders]]. |
-| destination | The destination file location. Can include [[Path Placeholders]]. Not used by the `Delete` action. |
+| source | The source file location. Can include [[Placeholders]]. |
+| destination | The destination file location. Can include [[Placeholders]]. Not used by the `Delete` action. |
 | verify| Flag that indicates whether files are to be verified using a hash for the `Copy` or `Move` action. Default: false. |
 | keepTimestamps | Indicates that the destination creation and modified timestamps should be kept the same as the source. Only applies to the `Copy` and `Move` actions. |
 
@@ -50,11 +50,11 @@ The `<type>` element specifies type of action to be performed. The valid values 
 
 ### Source
 
-The source path is specified with the `<source>` element. This value is used by the `Copy`, `Move`, and `Delete`. For the `Delete` action, the path specified here will be deleted. The path value specified can use [[Path Placeholders]] to provide dynamic path content.
+The source path is specified with the `<source>` element. This value is used by the `Copy`, `Move`, and `Delete`. For the `Delete` action, the path specified here will be deleted. The path value specified can use [[Placeholders]] to provide dynamic path content.
 
 ### Destination
 
-The destination path is specified with the `<destination>` element. This value is used by the `Copy` and `Move`, and this value is ignored when performing the `Delete` action. The path value specified can use [[Path Placeholders]] to provide dynamic path content.
+The destination path is specified with the `<destination>` element. This value is used by the `Copy` and `Move`, and this value is ignored when performing the `Delete` action. The path value specified can use [[Placeholders]] to provide dynamic path content.
 
 ### Verify
 
