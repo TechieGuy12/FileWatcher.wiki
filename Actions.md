@@ -8,10 +8,10 @@ Since a watch can perform multiple actions, the `<actions>` element can include 
 <watches>
     <watch>
         <actions>
+            <variables></variables>        
             <action>
-                <triggers>
-                    <trigger></trigger>
-                </triggers>            
+                <triggers></triggers>
+                <variables></variables>                            
                 <type></type>
                 <source></source>
                 <destination></destination>
@@ -24,18 +24,28 @@ Since a watch can perform multiple actions, the `<actions>` element can include 
 </watches>
 ```
 
+## Actions Elements
+
+A `<actions>` element can contain the following child elements:
+
+| Element | Description |
+| --------- | ----------- |
+| `variables` | (Version 2.x or higher.) The variables for all child steps. For more information, see [[Variables]]. |
+| `action` | An action to perform. |
+
 ## Action Elements
 
 To perform an action, the following information can be specified:
 | Element| Description |
 | --------- | ----------- |
-| triggers | The triggers for the notification. For more information, see [[Triggers]]. |
-| type | The type of action to perform. |
-| source | The source file location. Can include [[Placeholders]]. |
-| destination | The destination file location. Can include [[Placeholders]]. Not used by the `Delete` action. |
-| verify| Flag that indicates whether files are to be verified using a hash for the `Copy` or `Move` action. Default: false. |
-| keepTimestamps | Indicates that the destination creation and modified timestamps should be kept the same as the source. Only applies to the `Copy` and `Move` actions. |
-| waitbefore | Number of milliseconds to wait before performing the action. |
+| `triggers` | The triggers for the notification. For more information, see [[Triggers]]. |
+| `type` | The type of action to perform. |
+| `source` | The source file location. Can include [[Placeholders]]. |
+| `destination` | The destination file location. Can include [[Placeholders]]. Not used by the `Delete` action. |
+| `verify` | Flag that indicates whether files are to be verified using a hash for the `Copy` or `Move` action. Default: false. |
+| `keepTimestamps` | Indicates that the destination creation and modified timestamps should be kept the same as the source. Only applies to the `Copy` and `Move` actions. |
+| `waitbefore` | Number of milliseconds to wait before performing the action. |
+| `variables` | (Version 2.x or higher.) The variables for all child steps. For more information, see [[Variables]]. |
 
 ### Triggers
 
@@ -103,11 +113,11 @@ Delete a matching file in `C:\Temp` when one is created in `C:\Temp2`. If the fi
 <watches>
     <watch>
         <path>C:\Temp2</path>
-        <actions>
+        <actions>        
             <action>
                 <triggers>
                     <trigger>Create</trigger>
-                </triggers>            
+                </triggers>                           
                 <type>Delete</type>
                 <source>C:\Temp\[fullpath]</source>
                 <verify>true</verify>

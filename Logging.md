@@ -4,11 +4,31 @@ Any messages or errors that happen within File Watcher are written to a log file
 
 | Element| Description |
 | --------- | ----------- |
-| path | The full path to the log file. Default `%TEMP%\fw.log`. |
-| size | The maximum size of the log file in megabytes before the log file is rolled over to a new file. Default: 5. |
-| number | The number of log files to retain. Default: 10. |
+| `path` | The full path to the log file. Default `%TEMP%\fw.log`. |
+| `size` | The maximum size of the log file in megabytes before the log file is rolled over to a new file. Default: 5. |
+| `number` | The number of log files to retain. Default: 10. |
+| `level` | (Version 2.x or higher.) The level of logging to include. Default: `INFO`. |
 
 All the elements listed above are optional, and if no logging elements are specified, the `<logging>` element can be omitted entirely from the configuration file.
+
+## Level
+
+> [!NOTE]
+> Log level is available in version 2.x and higher.
+
+To control how much information is displayed in the log, the `<level>` element can be set to one of the following values:
+
+| Attribute| Description |
+| --------- | ----------- |
+| DEBUG | All debugging information. |
+| INFO | (Default) Any information messages. |
+| WARNING | Any warning messages. |
+| ERROR | Any error message. |
+| FATAL | Any fatal messages that stop FileWatch from running. |
+> [!NOTE]
+> The above values are case-sensitive, so they will need to be added to the configuration file as shown above.
+
+Information for all higher log levels are also displayed. For example, if the log level is set to `WARNING` then all messages then all error and fatal messages are displayed, but debug and information messages are not displayed.
 
 ## Examples
 

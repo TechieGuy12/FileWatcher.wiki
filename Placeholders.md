@@ -6,23 +6,24 @@ Specific functions for a [[watch|Watch]] that require specifying a path can make
 
 | Placeholder| Description |
 | --------- | ----------- |
-| [exactpath] | The full path of the changed file, including the watch path. |
-| [fullpath] | The full path of the changed file, excluding the watch path. |
-| [path] | The path of the changed file without the watch path and the file. |
-| [file] | The name of the changed file with the extension. |
-| [filename] | The name of the changed file without the extension. |
-| [extension] | The extension of the changed file. |
-| [oldexactpath] | The original full path of the renamed file, including the watch path. |
-| [oldfullpath] | The original full path of the renamed file, excluding the watch path. |
-| [oldpath] | The original path of the renamed file without the watch path and the file. |
-| [oldfile] | The original name of the renamed file with the extension. |
-| [oldfilename] | The original name of the renamed file without the extension. |
-| [oldextension] | The original extension of the renamed file. |
-| [createddate:format] | The created date and time of the changed file. For format information please see [[Date Format]] |
-| [modifieddate:format] | The modified date and time of the changed file. For format information please see [[Date Format]] |
-| [currentdate:format] | The current system date and time. For format information please see [[Date Format]] |
-| [env:{name}] | Gets the value of the environment variable specified by {name}. |
-| [urlenc:{value}] | URL-encodes the string specified by {value}. |
+| `[exactpath]` | The full path of the changed file, including the watch path. |
+| `[fullpath]` | The full path of the changed file, excluding the watch path. |
+| `[path]` | The path of the changed file without the watch path and the file. |
+| `[file]` | The name of the changed file with the extension. |
+| `[filename]` | The name of the changed file without the extension. |
+| `[extension]` | The extension of the changed file. |
+| `[oldexactpath]` | The original full path of the renamed file, including the watch path. |
+| `[oldfullpath]` | The original full path of the renamed file, excluding the watch path. |
+| `[oldpath]` | The original path of the renamed file without the watch path and the file. |
+| `[oldfile]` | The original name of the renamed file with the extension. |
+| `[oldfilename]` | The original name of the renamed file without the extension. |
+| `[oldextension]` | The original extension of the renamed file. |
+| `[createddate:format]` | The created date and time of the changed file. For format information please see [[Date Format]] |
+| `[modifieddate:format]` | The modified date and time of the changed file. For format information please see [[Date Format]] |
+| `[currentdate:format]` | The current system date and time. For format information please see [[Date Format]] |
+| `[env:{name}]` | Gets the value of the environment variable specified by {name}. |
+| `[urlenc:{value}]` | URL-encodes the string specified by {value}. |
+| `[var:{name}]` | (Version 2.x or higher.) Gets the value of a variable specified by {name}. The {name} is not case-sensitive. |
 
 ## Examples
 
@@ -30,12 +31,12 @@ For the file, `C:\Temp\Documents\test.doc`, with the watch path of `C:\Temp`, th
 
 | Placeholder| Value|
 | --------- | ----------- |
-| [exactpath] | `C:\Temp\Documents\test.doc` |
-| [fullpath] | `Documents\test.doc` |
-| [path] | `Documents` |
-| [file] | `test.doc` |
-| [filename] | `test` |
-| [extension] | `.doc` |
+| `[exactpath]` | `C:\Temp\Documents\test.doc` |
+| `[fullpath]` | `Documents\test.doc` |
+| `[path]` | `Documents` |
+| `[file]` | `test.doc` |
+| `[filename]`| `test` |
+| `[extension]`| `.doc` |
 
 The following table shows the values for a source file, and a destination definition using the current date placeholder:
 | Name | Value |
