@@ -16,7 +16,7 @@ Variables allow for storing information that can be used multiple times in the w
 
 ## Usage
 
-The [[placeholder|Placeholder]] `[var:{name}]` is used to specify where to use a variable. Replace `{name}` with the actual variable name.
+The [[placeholder|Placeholders]] `[var:{name}]` is used to specify where to use a variable. Replace `{name}` with the actual variable name.
 
 A variable can be used in any place where a `placeholder` can be used.
 
