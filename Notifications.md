@@ -43,7 +43,7 @@ A `<notifications>` element can contain the following child elements:
 
 | Element | Description |
 | --------- | ----------- |
-| `variables` | (Version 2.x or higher.) The variables for all child steps. For more information, see [[Variables]]. |
+| `variables` | (Optional) (Version 2.x or higher.) The variables for all child steps. For more information, see [[Variables]]. |
 | `notification` | A notification to send to an endpoint. |
 
 ## Notification Elements
@@ -55,8 +55,8 @@ To send a notification request to an endpoint, the following information can be 
 | `url` | The URL to connect to for the notification. Can include [[Placeholders]] |
 | `method` | The HTTP method to use for the request. Default: POST |
 | `triggers` | The triggers for the notification. For more information, see [[Triggers]]. |
-| `data` | Data to send for the request. |
-| `variables` | (Version 2.x or higher.) The variables for all child steps. For more information, see [[Variables]]. |
+| `data` | (Optional) Data to send for the request. |
+| `variables` | (Optional) (Version 2.x or higher.) The variables for all child steps. For more information, see [[Variables]]. |
 
 ### URL
 

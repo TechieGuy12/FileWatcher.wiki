@@ -4,10 +4,10 @@ Any messages or errors that happen within File Watcher are written to a log file
 
 | Element| Description |
 | --------- | ----------- |
-| `path` | The full path to the log file. Default `%TEMP%\fw.log`. |
-| `size` | The maximum size of the log file in megabytes before the log file is rolled over to a new file. Default: 5. |
-| `number` | The number of log files to retain. Default: 10. |
-| `level` | (Version 2.x or higher.) The level of logging to include. Default: `INFO`. |
+| `path` | (Optional) The full path to the log file. Default `%TEMP%\fw.log`. |
+| `size` | (Optional) The maximum size of the log file in megabytes before the log file is rolled over to a new file. Default: 5. |
+| `number` | (Optional) The number of log files to retain. Default: 10. |
+| `level` | (Optional) (Version 2.x or higher.) The level of logging to include. Default: `INFO`. |
 
 All the elements listed above are optional, and if no logging elements are specified, the `<logging>` element can be omitted entirely from the configuration file.
 

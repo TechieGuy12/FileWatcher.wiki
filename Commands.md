@@ -29,7 +29,7 @@ A `<commands>` element can contain the following child elements:
 
 | Element | Description |
 | --------- | ----------- |
-| `variables` | (Version 2.x or higher.) The variables for all child steps. For more information, see [[Variables]]. |
+| `variables` | (Optional) (Version 2.x or higher.) The variables for all child steps. For more information, see [[Variables]]. |
 | `command` | A command to run. |
 
 ## Command Elements
@@ -39,9 +39,9 @@ The following elements are used to specify the command to execute:
 | --------- | ----------- |
 | `triggers` | The triggers for the notification. For more information, see [[Triggers]]. |
 | `path` | The full path of the file to execute. Can include [[Placeholders]]. |
-| `arguments` | Arguments to pass into the command. Can include [[Placeholders]]. |
-| `waitbefore` | Number of milliseconds to wait before running the command. |
-| `variables` | (Version 2.x or higher.) The variables for all child steps. For more information, see [[Variables]]. |
+| `arguments` | (Optional) Arguments to pass into the command. Can include [[Placeholders]]. |
+| `waitbefore` | (Optional) Number of milliseconds to wait before running the command. |
+| `variables` | (Optional) (Version 2.x or higher.) The variables for all child steps. For more information, see [[Variables]]. |
 
 ### Triggers
 

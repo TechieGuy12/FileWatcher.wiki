@@ -35,7 +35,7 @@ A `<steps>` element can contain the following child elements:
 
 | Element | Description |
 | --------- | ----------- |
-| `variables` | The variables for all child steps. For more information, see [[Variables]]. |
+| `variables` | (Optional) The variables for all child steps. For more information, see [[Variables]]. |
 | `step` | Each step to be executed. |
 
 ## Step Elements
@@ -45,11 +45,11 @@ Each step element can contain the following elements:
 | Element | Description |
 | --------- | ----------- |
 | `id` | The unique identifier for the step within the workflow. |
-| `needs` | A list of steps that will need to completed before this step can run. For more information, see [[Needs]]. |
-| `variables` | The variables for all child steps. For more information, see [[Variables]]. |
-| `action` | The action to be performed. For more information, see [[Actions]]. |
-| `command` | The action to be performed. For more information, see [[Commands]]. |
-| `notification` | The action to be performed. For more information, see [[Notifications]]. |
+| `needs` | (Optional) A list of steps that will need to completed before this step can run. For more information, see [[Needs]]. |
+| `variables` | (Optional) The variables for all child steps. For more information, see [[Variables]]. |
+| `action` | (Optional) The action to be performed. For more information, see [[Actions]]. |
+| `command` | (Optional) The action to be performed. For more information, see [[Commands]]. |
+| `notification` | (Optional) The action to be performed. For more information, see [[Notifications]]. |
 
 Unlike a [[watch|Watch]], a `<step>` element can only contain one action, command, and notification.
 

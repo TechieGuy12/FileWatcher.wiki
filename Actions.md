@@ -30,7 +30,7 @@ A `<actions>` element can contain the following child elements:
 
 | Element | Description |
 | --------- | ----------- |
-| `variables` | (Version 2.x or higher.) The variables for all child steps. For more information, see [[Variables]]. |
+| `variables` | (Optional) (Version 2.x or higher.) The variables for all child steps. For more information, see [[Variables]]. |
 | `action` | An action to perform. |
 
 ## Action Elements
@@ -42,10 +42,10 @@ To perform an action, the following information can be specified:
 | `type` | The type of action to perform. |
 | `source` | The source file location. Can include [[Placeholders]]. |
 | `destination` | The destination file location. Can include [[Placeholders]]. Not used by the `Delete` action. |
-| `verify` | Flag that indicates whether files are to be verified using a hash for the `Copy` or `Move` action. Default: false. |
-| `keepTimestamps` | Indicates that the destination creation and modified timestamps should be kept the same as the source. Only applies to the `Copy` and `Move` actions. |
-| `waitbefore` | Number of milliseconds to wait before performing the action. |
-| `variables` | (Version 2.x or higher.) The variables for all child steps. For more information, see [[Variables]]. |
+| `verify` | (Optional) Flag that indicates whether files are to be verified using a hash for the `Copy` or `Move` action. Default: false. |
+| `keepTimestamps` | (Optional) Indicates that the destination creation and modified timestamps should be kept the same as the source. Only applies to the `Copy` and `Move` actions. |
+| `waitbefore` | (Optional) Number of milliseconds to wait before performing the action. |
+| `variables` | (Optional) (Version 2.x or higher.) The variables for all child steps. For more information, see [[Variables]]. |
 
 ### Triggers
 

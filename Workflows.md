@@ -31,7 +31,7 @@ A `<workflows>` element can contain the following child elements:
 
 | Element | Description |
 | --------- | ----------- |
-| `variables` | The variables for all child workflows. For more information, see [[Variables]]. |
+| `variables` | (Optional) The variables for all child workflows. For more information, see [[Variables]]. |
 | `workflow` | Each workflow to be executed. |
 
 ## Workflow Elements
@@ -42,7 +42,7 @@ The following table lists the elements that can be provided for a `<workflow>` e
 | --------- | ----------- |
 | `triggers` | The triggers for the workflow. For more information, see [[Triggers]]. |
 | `steps` | The steps to be executed. For more information, see [[Steps]]. |
-| `variables` | The variables for the workflow. For more information, see [[Variables]]. |
+| `variables` | (Optional) The variables for the workflow. For more information, see [[Variables]]. |
 
 ## Examples
 
